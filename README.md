@@ -86,8 +86,6 @@ Each task tests logic, creativity, and problem-solving — wrapped in a delightf
 ```
 /2025/
 ├─ 001/
-│ ├─ Input.py                 # Raw puzzle input 
-│ ├─ task.md                  # Puzzle description
 │ ├─ partOne.py               # My Part 1 solution
 │ ├─ partTwo.py               # My Part 2 solution
 │ ├─ partOne_bestSolution.py  # Smart Solution for Part 1

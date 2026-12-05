@@ -1,112 +1,199 @@
-# 🎄 Advent of Code – Progress Tracker
+# 🎄 Advent of Code – My Coding Journey
 
-A collection of my solutions for **Advent of Code**, implemented day by day throughout December.  
-Each day brings **two puzzles**: a warm-up and a twist.  
-This repository documents my progress and provides clean, reproducible code solutions.
+Welcome to my **Advent of Code** repository!
+
+This repository contains my personal solutions to [Advent of Code](https://adventofcode.com/), an annual programming challenge created by **Eric Wastl**.
+
+Every December, a series of festive programming puzzles puts logical thinking, algorithmic creativity, and problem-solving skills to the test. Each day introduces a new challenge with two parts, often requiring increasingly clever approaches.
+
+## ❄️ About This Repository
+
+This project is more than a collection of solved puzzles. It documents my progress as a programmer and serves as a playground for exploring different algorithms, improving code quality, and discovering elegant solutions.
+
+For each challenge, I aim to complete three stages:
+
+1. **🎁 Solve:** Develop my own working solution to both puzzle parts.
+2. **⚡ Optimize:** Revisit the implementation to improve efficiency, readability, and overall code quality.
+3. **🧠 Review:** Explore particularly clever approaches, compare algorithms, and learn from alternative solutions.
+
+The goal isn't merely to find the correct answer, but to understand *why* a solution works and how it can be improved.
 
 ---
 
-## ❄️ Short Description  
-Advent of Code is a festive coding event where small daily challenges form a growing holiday story.  
-Each task tests logic, creativity, and problem-solving — wrapped in a delightful Christmas atmosphere.
+## ⭐ Progress Overview
 
----
-
-## 🎁 Progress Overview (2025)
+My progress is organized by year. Each section tracks completed puzzles, optimized implementations, and reviewed alternative solutions.
 
 <details>
-  <summary>AoC 2025 Progress</summary>
+<summary><b>🎄 Advent of Code 2025 – Progress Tracker</b></summary>
 
-| Day | Part 1 solved | Part 2 solved |
+### 🎁 Puzzle Completion
+
+| Day | Part 1 | Part 2 |
 |-----|--------|--------|
-| 001 | [x] | [x] |
-| 002 | [x] | [x] |
-| 003 | [x] | [x] |
-| 004 | [x] | [x] |
-| 005 | [x] | [x] |
-| 006 | [x] | [x] |
-| 007 | [x] | [x] |
-| 008 | [x] | [x] |
-| 009 | [x] | [x] |
-| 010 | [x] | [ ] |
-| 011 | [x] | [ ] |
-| 012 | [ ] | [ ] |
+| 001 | ✅ | ✅ |
+| 002 | ✅ | ✅ |
+| 003 | ✅ | ✅ |
+| 004 | ✅ | ✅ |
+| 005 | ✅ | ✅ |
+| 006 | ✅ | ✅ |
+| 007 | ✅ | ✅ |
+| 008 | ✅ | ✅ |
+| 009 | ✅ | ✅ |
+| 010 | ✅ | ⬜ |
+| 011 | ✅ | ⬜ |
+| 012 | ⬜ | ⬜ |
+
+### ⚡ Code Optimization
+
+| Day | Part 1 | Part 2 |
+|-----|--------|--------|
+| 001 | ✅ | ✅ |
+| 002 | ✅ | ✅ |
+| 003 | ⬜ | ⬜ |
+| 004 | ⬜ | ⬜ |
+| 005 | ⬜ | ⬜ |
+| 006 | ⬜ | ⬜ |
+| 007 | ⬜ | ⬜ |
+| 008 | ⬜ | ⬜ |
+| 009 | ⬜ | ⬜ |
+| 010 | ⬜ | ⬜ |
+| 011 | ✅ | ⬜ |
+| 012 | ⬜ | ⬜ |
+
+### 🧠 Best Solutions & Algorithm Review
+
+| Day | Part 1 | Part 2 |
+|-----|--------|--------|
+| 001 | ⬜ | ⬜ |
+| 002 | ⬜ | ⬜ |
+| 003 | ⬜ | ⬜ |
+| 004 | ⬜ | ⬜ |
+| 005 | ⬜ | ⬜ |
+| 006 | ⬜ | ⬜ |
+| 007 | ⬜ | ⬜ |
+| 008 | ⬜ | ⬜ |
+| 009 | ⬜ | ⬜ |
+| 010 | ⬜ | ⬜ |
+| 011 | ⬜ | ⬜ |
+| 012 | ⬜ | ⬜ |
+
+**2025 Summary**
+
+- 🎁 Puzzles solved: **20 / 24**
+- ⚡ Solutions optimized: **5 / 24**
+- 🧠 Solutions reviewed: **0 / 24**
+
+[Visit Advent of Code 2025](https://adventofcode.com/2025)
 
 </details>
 
-
 <details>
-  <summary>AoC 2025 optimized code Progress</summary>
+<summary><b>🎅 Advent of Code 2026 – Progress Tracker</b></summary>
 
-| Day | Part 1 optimized | Part 2 optimized |
+### 🎁 Puzzle Completion
+
+| Day | Part 1 | Part 2 |
 |-----|--------|--------|
-| 001 | [x] | [x] |
-| 002 | [x] | [x] |
-| 003 | [ ] | [ ] |
-| 004 | [ ] | [ ] |
-| 005 | [ ] | [ ] |
-| 006 | [ ] | [ ] |
-| 007 | [ ] | [ ] |
-| 008 | [ ] | [ ] |
-| 009 | [ ] | [ ] |
-| 010 | [ ] | [ ] |
-| 011 | [x] | [ ] |
-| 012 | [ ] | [ ] |
+| 001 | ⬜ | ⬜ |
+| 002 | ⬜ | ⬜ |
+| 003 | ⬜ | ⬜ |
+| 004 | ⬜ | ⬜ |
+| 005 | ⬜ | ⬜ |
+| 006 | ⬜ | ⬜ |
+| 007 | ⬜ | ⬜ |
+| 008 | ⬜ | ⬜ |
+| 009 | ⬜ | ⬜ |
+| 010 | ⬜ | ⬜ |
+| 011 | ⬜ | ⬜ |
+| 012 | ⬜ | ⬜ |
 
+### ⚡ Code Optimization
+
+| Day | Part 1 | Part 2 |
+|-----|--------|--------|
+| 001 | ⬜ | ⬜ |
+| 002 | ⬜ | ⬜ |
+| 003 | ⬜ | ⬜ |
+| 004 | ⬜ | ⬜ |
+| 005 | ⬜ | ⬜ |
+| 006 | ⬜ | ⬜ |
+| 007 | ⬜ | ⬜ |
+| 008 | ⬜ | ⬜ |
+| 009 | ⬜ | ⬜ |
+| 010 | ⬜ | ⬜ |
+| 011 | ⬜ | ⬜ |
+| 012 | ⬜ | ⬜ |
+
+### 🧠 Best Solutions & Algorithm Review
+
+| Day | Part 1 | Part 2 |
+|-----|--------|--------|
+| 001 | ⬜ | ⬜ |
+| 002 | ⬜ | ⬜ |
+| 003 | ⬜ | ⬜ |
+| 004 | ⬜ | ⬜ |
+| 005 | ⬜ | ⬜ |
+| 006 | ⬜ | ⬜ |
+| 007 | ⬜ | ⬜ |
+| 008 | ⬜ | ⬜ |
+| 009 | ⬜ | ⬜ |
+| 010 | ⬜ | ⬜ |
+| 011 | ⬜ | ⬜ |
+| 012 | ⬜ | ⬜ |
+
+**2026 Summary**
+
+- 🎁 Puzzles solved: **0 / 24**
+- ⚡ Solutions optimized: **0 / 24**
+- 🧠 Solutions reviewed: **0 / 24**
+
+[Visit Advent of Code 2026](https://adventofcode.com/2026)
 
 </details>
 
+---
 
-<details>
-  <summary>AoC 2025 best and smartest solutions review</summary>
+## 📁 Repository Structure
 
-| Day | Part 1 optimized | Part 2 optimized |
-|-----|--------|--------|
-| 001 | [ ] | [ ] |
-| 002 | [ ] | [ ] |
-| 003 | [ ] | [ ] |
-| 004 | [ ] | [ ] |
-| 005 | [ ] | [ ] |
-| 006 | [ ] | [ ] |
-| 007 | [ ] | [ ] |
-| 008 | [ ] | [ ] |
-| 009 | [ ] | [ ] |
-| 010 | [ ] | [ ] |
-| 011 | [ ] | [ ] |
-| 012 | [ ] | [ ] |
+    /
+    ├── 2025/
+    │   ├── 001/
+    │   │   ├── partOne.py
+    │   │   ├── partTwo.py
+    │   │   ├── partOne_bestSolution.py
+    │   │   └── partTwo_bestSolution.py
+    │   ├── 002/
+    │   └── ...
+    │
+    ├── 2026/
+    │   ├── 001/
+    │   │   ├── partOne.py
+    │   │   ├── partTwo.py
+    │   │   ├── partOne_bestSolution.py
+    │   │   └── partTwo_bestSolution.py
+    │   ├── 002/
+    │   └── ...
+    │
+    ├── utils/
+    │
+    └── README.md
 
+### 📝 Naming Conventions
 
-</details>
+- `001`–`012`: Puzzle day.
+- `partOne.py` / `partTwo.py`: My original solutions.
+- `partOne_bestSolution.py` / `partTwo_bestSolution.py`: Alternative, optimized, or particularly elegant implementations.
+- `utils/`: Optional shared utilities and helper functions.
 
+Each day's folder is intended to be **self-contained and reproducible**, allowing individual solutions to be explored and tested independently.
 
 ---
 
-## 🎄 Repository Structure
+## ⭐ Acknowledgements
 
-```
-/2025/
-├─ 001/
-│ ├─ partOne.py               # My Part 1 solution
-│ ├─ partTwo.py               # My Part 2 solution
-│ ├─ partOne_bestSolution.py  # Smart Solution for Part 1
-│ └─ partTwo_bestSolution.py  # Smart Solution for Part 2
-│  
-│
-├─ 002/
-│ └─ ... # same structure for each day
-│
-└─ utils/ # optional helpers, shared tools
-```
+Special thanks to **Eric Wastl** for creating Advent of Code and to the wonderful programming community for sharing ideas, creative algorithms, and inspiring solutions.
 
+Every puzzle is an opportunity to learn something new — sometimes the hard way, but always with a little Christmas spirit.
 
-**Naming convention:**  
-`0xx` = day number (001–012).  
-Each folder is fully self-contained and reproducible.
-
----
-
-## ⭐ Thanks  
-Thanks to **Eric Wastl** for creating Advent of Code  
-and to the community for inspiration, clever ideas, and algorithmic holiday spirit.
-
-Merry coding — and may every puzzle fall before your sleigh! 🎅✨
+**Merry coding, and may every puzzle fall before your sleigh! 🎅✨**
